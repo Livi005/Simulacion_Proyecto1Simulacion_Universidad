@@ -1,0 +1,15 @@
+Mejor valor objetivo: 3.14
+Tiempo de optimización: 0.95 s
+Configuración de ventanillas:
+  rollitos: 2
+  pollo: 3
+  arroz: 2
+  empanadas: 3
+  TOTAL: 10
+
+Comparación baseline vs optimizado:
+  rollitos: 52.62 -> 3.27 min (93.8% mejora)
+  pollo: 2.48 -> 0.18 min (92.8% mejora)
+  arroz: 3.90 -> 0.28 min (92.8% mejora)
+  empanadas: 8.44 -> 0.04 min (99.5% mejora)
+  TOTAL: 31.45 -> 7.02 min (77.7% mejora)

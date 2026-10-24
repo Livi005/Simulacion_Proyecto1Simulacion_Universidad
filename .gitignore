@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+experiments/results/*.png
+experiments/results/*.csv
+docs/figs/*.png
+.vscode/
+.idea/
+.DS_Store
