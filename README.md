@@ -1,3 +1,11 @@
+# Simulación de restaurante
+
+A discrete-event simulation of a restaurant that studies waiting times and resource allocation through queueing models and optimization.
+
+![Categoría](https://img.shields.io/badge/categoría-Simulaci%C3%B3n-EA580C?style=flat-square) ![Tecnología](https://img.shields.io/badge/tecnología-Python-EA580C?style=flat-square)
+
+---
+
 # Simulación de Eventos Discretos: Restaurante Chino
 
 Simulación de un restaurante chino con **SimPy**, optimización de recursos con **Optuna**, validación con **teoría de colas M/M/c**, y dashboard interactivo con **Streamlit**.
@@ -197,5 +205,5 @@ MIT — Libre para uso académico y comercial.
 
 ## 👤 Autora
 
-**Olivia Ibañez Mustelier**  
+**Olivia Ibanez Mustelier**  
 Proyecto de portafolio - Simulación 
